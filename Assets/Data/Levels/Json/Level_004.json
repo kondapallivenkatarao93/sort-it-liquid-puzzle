@@ -1,0 +1,116 @@
+{
+    "schemaVersion": 1,
+    "levelNumber": 4,
+    "numberOfColors": 3,
+    "tubeCapacity": 4,
+    "emptyTubes": 2,
+    "difficulty": 0,
+    "targetMoves": 11,
+    "optimalMoves": 10,
+    "seed": 444524,
+    "difficultyScore": 50.709835052490237,
+    "tubes": [
+        {
+            "tubeId": 0,
+            "capacity": 4,
+            "units": [
+                8,
+                8,
+                7,
+                6
+            ]
+        },
+        {
+            "tubeId": 1,
+            "capacity": 4,
+            "units": [
+                7,
+                8,
+                6,
+                7
+            ]
+        },
+        {
+            "tubeId": 2,
+            "capacity": 4,
+            "units": [
+                6,
+                8,
+                6,
+                7
+            ]
+        },
+        {
+            "tubeId": 3,
+            "capacity": 4,
+            "units": []
+        },
+        {
+            "tubeId": 4,
+            "capacity": 4,
+            "units": []
+        }
+    ],
+    "solution": [
+        {
+            "sourceIndex": 0,
+            "destinationIndex": 3,
+            "amount": 1,
+            "color": 6
+        },
+        {
+            "sourceIndex": 0,
+            "destinationIndex": 4,
+            "amount": 1,
+            "color": 7
+        },
+        {
+            "sourceIndex": 1,
+            "destinationIndex": 4,
+            "amount": 1,
+            "color": 7
+        },
+        {
+            "sourceIndex": 1,
+            "destinationIndex": 3,
+            "amount": 1,
+            "color": 6
+        },
+        {
+            "sourceIndex": 1,
+            "destinationIndex": 0,
+            "amount": 1,
+            "color": 8
+        },
+        {
+            "sourceIndex": 1,
+            "destinationIndex": 4,
+            "amount": 1,
+            "color": 7
+        },
+        {
+            "sourceIndex": 2,
+            "destinationIndex": 4,
+            "amount": 1,
+            "color": 7
+        },
+        {
+            "sourceIndex": 2,
+            "destinationIndex": 3,
+            "amount": 1,
+            "color": 6
+        },
+        {
+            "sourceIndex": 2,
+            "destinationIndex": 0,
+            "amount": 1,
+            "color": 8
+        },
+        {
+            "sourceIndex": 2,
+            "destinationIndex": 3,
+            "amount": 1,
+            "color": 6
+        }
+    ]
+}

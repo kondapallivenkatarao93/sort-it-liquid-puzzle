@@ -72,3 +72,4 @@ Thumbs.db
 
 # Keep the WebGL build published for GitHub Pages
 !/docs/
+/.utmp/

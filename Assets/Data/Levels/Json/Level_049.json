@@ -1,0 +1,188 @@
+{
+    "schemaVersion": 1,
+    "levelNumber": 49,
+    "numberOfColors": 6,
+    "tubeCapacity": 4,
+    "emptyTubes": 2,
+    "difficulty": 3,
+    "targetMoves": 19,
+    "optimalMoves": 17,
+    "seed": 5233332,
+    "difficultyScore": 94.2249984741211,
+    "tubes": [
+        {
+            "tubeId": 0,
+            "capacity": 4,
+            "units": [
+                5,
+                5,
+                3,
+                1
+            ]
+        },
+        {
+            "tubeId": 1,
+            "capacity": 4,
+            "units": [
+                3,
+                3,
+                6,
+                4
+            ]
+        },
+        {
+            "tubeId": 2,
+            "capacity": 4,
+            "units": [
+                2,
+                1,
+                4,
+                1
+            ]
+        },
+        {
+            "tubeId": 3,
+            "capacity": 4,
+            "units": [
+                6,
+                6,
+                2,
+                4
+            ]
+        },
+        {
+            "tubeId": 4,
+            "capacity": 4,
+            "units": [
+                1,
+                3,
+                5,
+                2
+            ]
+        },
+        {
+            "tubeId": 5,
+            "capacity": 4,
+            "units": [
+                4,
+                5,
+                6,
+                2
+            ]
+        },
+        {
+            "tubeId": 6,
+            "capacity": 4,
+            "units": []
+        },
+        {
+            "tubeId": 7,
+            "capacity": 4,
+            "units": []
+        }
+    ],
+    "solution": [
+        {
+            "sourceIndex": 0,
+            "destinationIndex": 6,
+            "amount": 1,
+            "color": 1
+        },
+        {
+            "sourceIndex": 2,
+            "destinationIndex": 6,
+            "amount": 1,
+            "color": 1
+        },
+        {
+            "sourceIndex": 3,
+            "destinationIndex": 2,
+            "amount": 1,
+            "color": 4
+        },
+        {
+            "sourceIndex": 4,
+            "destinationIndex": 3,
+            "amount": 1,
+            "color": 2
+        },
+        {
+            "sourceIndex": 2,
+            "destinationIndex": 7,
+            "amount": 2,
+            "color": 4
+        },
+        {
+            "sourceIndex": 1,
+            "destinationIndex": 7,
+            "amount": 1,
+            "color": 4
+        },
+        {
+            "sourceIndex": 2,
+            "destinationIndex": 6,
+            "amount": 1,
+            "color": 1
+        },
+        {
+            "sourceIndex": 3,
+            "destinationIndex": 2,
+            "amount": 2,
+            "color": 2
+        },
+        {
+            "sourceIndex": 1,
+            "destinationIndex": 3,
+            "amount": 1,
+            "color": 6
+        },
+        {
+            "sourceIndex": 0,
+            "destinationIndex": 1,
+            "amount": 1,
+            "color": 3
+        },
+        {
+            "sourceIndex": 4,
+            "destinationIndex": 0,
+            "amount": 1,
+            "color": 5
+        },
+        {
+            "sourceIndex": 4,
+            "destinationIndex": 1,
+            "amount": 1,
+            "color": 3
+        },
+        {
+            "sourceIndex": 4,
+            "destinationIndex": 6,
+            "amount": 1,
+            "color": 1
+        },
+        {
+            "sourceIndex": 5,
+            "destinationIndex": 2,
+            "amount": 1,
+            "color": 2
+        },
+        {
+            "sourceIndex": 5,
+            "destinationIndex": 3,
+            "amount": 1,
+            "color": 6
+        },
+        {
+            "sourceIndex": 5,
+            "destinationIndex": 0,
+            "amount": 1,
+            "color": 5
+        },
+        {
+            "sourceIndex": 5,
+            "destinationIndex": 7,
+            "amount": 1,
+            "color": 4
+        }
+    ]
+}

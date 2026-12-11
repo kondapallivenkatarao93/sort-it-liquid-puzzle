@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: accda160f7dd0c745a20ea934ef6867e, type: 3}
+  m_Name: SampleLevelDatabase
+  m_EditorClassIdentifier: SortIt.Data::SortIt.Data.LevelDatabase
+  levels:
+  - {fileID: 11400000, guid: d684084fe419cd5468323c5d47889b45, type: 2}
+  - {fileID: 11400000, guid: afd755a0d662bff46bcda1b5eeac382b, type: 2}
+  - {fileID: 11400000, guid: e23ca6989d8694b48af62005ff172fc9, type: 2}
+  - {fileID: 11400000, guid: 59998c8669e806b4187cd47e4d1a880f, type: 2}
+  - {fileID: 11400000, guid: 2df5473bcaae3e144b49ceaabaa88d3a, type: 2}
+  - {fileID: 11400000, guid: a491fd68dc5980f4eb3268a7eb3d5b10, type: 2}
+  - {fileID: 11400000, guid: 2ffff02828462de4ab85b16f276fc860, type: 2}
+  - {fileID: 11400000, guid: db17393ef4f5ee248b3a5453501c96d7, type: 2}
+  - {fileID: 11400000, guid: f361c3b58e5f05747a5904873c994904, type: 2}
+  - {fileID: 11400000, guid: 7907d17289bbb0442b42e754cb43ff8d, type: 2}
+  - {fileID: 11400000, guid: 0df7d90696c35604dbe3003440a5888e, type: 2}
+  - {fileID: 11400000, guid: e427b670bd7ff074e9c757b5ec9fe0cc, type: 2}
+  - {fileID: 11400000, guid: 15237ecddcd86284295a04ab8d33af6f, type: 2}
+  - {fileID: 11400000, guid: 0745b32b7f98a004dad314990a998f65, type: 2}
+  - {fileID: 11400000, guid: cba359127c8076c4199d39acd2a51c51, type: 2}
+  - {fileID: 11400000, guid: 3f2ab8287b03ff04790f9b61e469cd39, type: 2}
+  - {fileID: 11400000, guid: 7b8f0a8fd7ca04e409075ce24eacda16, type: 2}
+  - {fileID: 11400000, guid: afce58339e108954390cbba2954e221a, type: 2}
+  - {fileID: 11400000, guid: 875bb6809efab4e4c82dac68ab2c8fea, type: 2}
+  - {fileID: 11400000, guid: 6a7e6a4fa4f37d04ab59cc8b1ba83bd6, type: 2}
+  - {fileID: 11400000, guid: 24fe66a06d9431d489d72a69747c6ef5, type: 2}
+  - {fileID: 11400000, guid: 61369dfad2d43224e8efa020b518224e, type: 2}
+  - {fileID: 11400000, guid: cea8cf3e9b1f89a4792a8e1dab7416bc, type: 2}
+  - {fileID: 11400000, guid: 0bec8e0f08d0d2043bf2a9b9fb7a3626, type: 2}
+  - {fileID: 11400000, guid: dd017b13d39527d478d4796d988fe0fa, type: 2}
+  jsonLevels: []

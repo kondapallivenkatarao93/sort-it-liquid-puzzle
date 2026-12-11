@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c09db3ffbd73f824f8afe46b4a65eb1f, type: 3}
+  m_Name: LevelConfig
+  m_EditorClassIdentifier: SortIt.Data::SortIt.Data.LevelConfig
+  defaultTubeCapacity: 4
+  maxUndoHistory: 25
+  maxExtraTubesPerLevel: 1
+  baseLevelRewardCoins: 25
+  bonusCoinsPerStar: 15
+  addTubeCostCoins: 50
+  hintCostCoins: 30
+  startingCoins: 150
+  threeStarMoveMultiplier: 1
+  twoStarMoveMultiplier: 1.35
+  progressionBands:
+  - minLevel: 1
+    maxLevel: 5
+    minColors: 2
+    maxColors: 3
+    emptyTubes: 2
+    minSolutionLength: 3
+    maxSolutionLength: 10
+    scrambleSteps: 10
+    difficulty: 0
+  - minLevel: 6
+    maxLevel: 15
+    minColors: 3
+    maxColors: 4
+    emptyTubes: 2
+    minSolutionLength: 7
+    maxSolutionLength: 18
+    scrambleSteps: 18
+    difficulty: 1
+  - minLevel: 16
+    maxLevel: 30
+    minColors: 4
+    maxColors: 5
+    emptyTubes: 2
+    minSolutionLength: 11
+    maxSolutionLength: 26
+    scrambleSteps: 26
+    difficulty: 2
+  - minLevel: 31
+    maxLevel: 50
+    minColors: 5
+    maxColors: 6
+    emptyTubes: 2
+    minSolutionLength: 15
+    maxSolutionLength: 34
+    scrambleSteps: 34
+    difficulty: 3
+  - minLevel: 51
+    maxLevel: 2147483647
+    minColors: 6
+    maxColors: 8
+    emptyTubes: 2
+    minSolutionLength: 20
+    maxSolutionLength: 48
+    scrambleSteps: 44
+    difficulty: 4

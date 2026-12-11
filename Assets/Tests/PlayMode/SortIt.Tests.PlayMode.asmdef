@@ -1,0 +1,32 @@
+{
+    "name": "SortIt.Tests.PlayMode",
+    "rootNamespace": "SortIt.Tests.PlayMode",
+    "references": [
+        "SortIt.Data",
+        "SortIt.Puzzle",
+        "SortIt.Solver",
+        "SortIt.Generator",
+        "SortIt.Save",
+        "SortIt.Core",
+        "SortIt.Animation",
+        "SortIt.UI",
+        "DOTween.Modules",
+        "Unity.TextMeshPro",
+        "Unity.InputSystem",
+        "UnityEngine.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll",
+        "DOTween.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

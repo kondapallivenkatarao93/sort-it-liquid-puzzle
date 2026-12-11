@@ -1,0 +1,98 @@
+{
+    "schemaVersion": 1,
+    "levelNumber": 5,
+    "numberOfColors": 3,
+    "tubeCapacity": 4,
+    "emptyTubes": 2,
+    "difficulty": 1,
+    "targetMoves": 8,
+    "optimalMoves": 7,
+    "seed": 658872,
+    "difficultyScore": 42.04911422729492,
+    "tubes": [
+        {
+            "tubeId": 0,
+            "capacity": 4,
+            "units": [
+                8,
+                8,
+                5,
+                8
+            ]
+        },
+        {
+            "tubeId": 1,
+            "capacity": 4,
+            "units": [
+                4,
+                4,
+                5,
+                4
+            ]
+        },
+        {
+            "tubeId": 2,
+            "capacity": 4,
+            "units": [
+                5,
+                5,
+                8,
+                4
+            ]
+        },
+        {
+            "tubeId": 3,
+            "capacity": 4,
+            "units": []
+        },
+        {
+            "tubeId": 4,
+            "capacity": 4,
+            "units": []
+        }
+    ],
+    "solution": [
+        {
+            "sourceIndex": 1,
+            "destinationIndex": 3,
+            "amount": 1,
+            "color": 4
+        },
+        {
+            "sourceIndex": 2,
+            "destinationIndex": 3,
+            "amount": 1,
+            "color": 4
+        },
+        {
+            "sourceIndex": 0,
+            "destinationIndex": 2,
+            "amount": 1,
+            "color": 8
+        },
+        {
+            "sourceIndex": 0,
+            "destinationIndex": 1,
+            "amount": 1,
+            "color": 5
+        },
+        {
+            "sourceIndex": 2,
+            "destinationIndex": 0,
+            "amount": 2,
+            "color": 8
+        },
+        {
+            "sourceIndex": 1,
+            "destinationIndex": 2,
+            "amount": 2,
+            "color": 5
+        },
+        {
+            "sourceIndex": 1,
+            "destinationIndex": 3,
+            "amount": 2,
+            "color": 4
+        }
+    ]
+}

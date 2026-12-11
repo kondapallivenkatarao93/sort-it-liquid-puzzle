@@ -1,0 +1,30 @@
+{
+    "name": "SortIt.Editor",
+    "rootNamespace": "SortIt.Editor",
+    "references": [
+        "SortIt.Data",
+        "SortIt.Puzzle",
+        "SortIt.Solver",
+        "SortIt.Generator",
+        "SortIt.Save",
+        "SortIt.Core",
+        "SortIt.Animation",
+        "SortIt.UI",
+        "DOTween.Modules",
+        "Unity.TextMeshPro",
+        "Unity.InputSystem",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

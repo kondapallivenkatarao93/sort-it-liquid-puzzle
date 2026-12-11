@@ -1,0 +1,226 @@
+{
+    "schemaVersion": 1,
+    "levelNumber": 53,
+    "numberOfColors": 8,
+    "tubeCapacity": 4,
+    "emptyTubes": 2,
+    "difficulty": 4,
+    "targetMoves": 23,
+    "optimalMoves": 20,
+    "seed": 5681353,
+    "difficultyScore": 100.0,
+    "tubes": [
+        {
+            "tubeId": 0,
+            "capacity": 4,
+            "units": [
+                3,
+                3,
+                3,
+                6
+            ]
+        },
+        {
+            "tubeId": 1,
+            "capacity": 4,
+            "units": [
+                1,
+                1,
+                1,
+                7
+            ]
+        },
+        {
+            "tubeId": 2,
+            "capacity": 4,
+            "units": [
+                6,
+                6,
+                5,
+                4
+            ]
+        },
+        {
+            "tubeId": 3,
+            "capacity": 4,
+            "units": [
+                7,
+                7,
+                2,
+                8
+            ]
+        },
+        {
+            "tubeId": 4,
+            "capacity": 4,
+            "units": [
+                8,
+                6,
+                5,
+                2
+            ]
+        },
+        {
+            "tubeId": 5,
+            "capacity": 4,
+            "units": [
+                5,
+                5,
+                1,
+                2
+            ]
+        },
+        {
+            "tubeId": 6,
+            "capacity": 4,
+            "units": [
+                4,
+                3,
+                7,
+                4
+            ]
+        },
+        {
+            "tubeId": 7,
+            "capacity": 4,
+            "units": [
+                2,
+                8,
+                4,
+                8
+            ]
+        },
+        {
+            "tubeId": 8,
+            "capacity": 4,
+            "units": []
+        },
+        {
+            "tubeId": 9,
+            "capacity": 4,
+            "units": []
+        }
+    ],
+    "solution": [
+        {
+            "sourceIndex": 7,
+            "destinationIndex": 8,
+            "amount": 1,
+            "color": 8
+        },
+        {
+            "sourceIndex": 2,
+            "destinationIndex": 7,
+            "amount": 1,
+            "color": 4
+        },
+        {
+            "sourceIndex": 3,
+            "destinationIndex": 8,
+            "amount": 1,
+            "color": 8
+        },
+        {
+            "sourceIndex": 4,
+            "destinationIndex": 3,
+            "amount": 1,
+            "color": 2
+        },
+        {
+            "sourceIndex": 4,
+            "destinationIndex": 2,
+            "amount": 1,
+            "color": 5
+        },
+        {
+            "sourceIndex": 0,
+            "destinationIndex": 4,
+            "amount": 1,
+            "color": 6
+        },
+        {
+            "sourceIndex": 3,
+            "destinationIndex": 9,
+            "amount": 2,
+            "color": 2
+        },
+        {
+            "sourceIndex": 1,
+            "destinationIndex": 3,
+            "amount": 1,
+            "color": 7
+        },
+        {
+            "sourceIndex": 5,
+            "destinationIndex": 9,
+            "amount": 1,
+            "color": 2
+        },
+        {
+            "sourceIndex": 5,
+            "destinationIndex": 1,
+            "amount": 1,
+            "color": 1
+        },
+        {
+            "sourceIndex": 2,
+            "destinationIndex": 5,
+            "amount": 2,
+            "color": 5
+        },
+        {
+            "sourceIndex": 4,
+            "destinationIndex": 2,
+            "amount": 2,
+            "color": 6
+        },
+        {
+            "sourceIndex": 4,
+            "destinationIndex": 8,
+            "amount": 1,
+            "color": 8
+        },
+        {
+            "sourceIndex": 6,
+            "destinationIndex": 4,
+            "amount": 1,
+            "color": 4
+        },
+        {
+            "sourceIndex": 6,
+            "destinationIndex": 3,
+            "amount": 1,
+            "color": 7
+        },
+        {
+            "sourceIndex": 6,
+            "destinationIndex": 0,
+            "amount": 1,
+            "color": 3
+        },
+        {
+            "sourceIndex": 4,
+            "destinationIndex": 6,
+            "amount": 1,
+            "color": 4
+        },
+        {
+            "sourceIndex": 7,
+            "destinationIndex": 6,
+            "amount": 2,
+            "color": 4
+        },
+        {
+            "sourceIndex": 7,
+            "destinationIndex": 8,
+            "amount": 1,
+            "color": 8
+        },
+        {
+            "sourceIndex": 7,
+            "destinationIndex": 9,
+            "amount": 1,
+            "color": 2
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+<linker>
+  <assembly fullname="SortIt.Data" preserve="all"/>
+  <assembly fullname="SortIt.Puzzle" preserve="all"/>
+  <assembly fullname="SortIt.Solver" preserve="all"/>
+  <assembly fullname="SortIt.Generator" preserve="all"/>
+  <assembly fullname="SortIt.Save" preserve="all"/>
+  <assembly fullname="SortIt.Core" preserve="all"/>
+  <assembly fullname="SortIt.Animation" preserve="all"/>
+  <assembly fullname="SortIt.UI" preserve="all"/>
+  <assembly fullname="DOTween" preserve="all"/>
+  <assembly fullname="DOTween.Modules" preserve="all"/>
+</linker>

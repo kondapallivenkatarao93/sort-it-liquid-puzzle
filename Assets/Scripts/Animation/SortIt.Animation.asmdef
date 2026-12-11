@@ -1,0 +1,21 @@
+{
+    "name": "SortIt.Animation",
+    "rootNamespace": "SortIt.Animation",
+    "references": [
+        "SortIt.Data",
+        "SortIt.Puzzle",
+        "SortIt.Solver",
+        "SortIt.Core",
+        "DOTween.Modules",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,70 @@
+{
+    "schemaVersion": 1,
+    "levelNumber": 3,
+    "numberOfColors": 2,
+    "tubeCapacity": 4,
+    "emptyTubes": 2,
+    "difficulty": 0,
+    "targetMoves": 5,
+    "optimalMoves": 4,
+    "seed": 338458,
+    "difficultyScore": 27.524999618530275,
+    "tubes": [
+        {
+            "tubeId": 0,
+            "capacity": 4,
+            "units": [
+                2,
+                3,
+                3,
+                2
+            ]
+        },
+        {
+            "tubeId": 1,
+            "capacity": 4,
+            "units": [
+                2,
+                2,
+                3,
+                3
+            ]
+        },
+        {
+            "tubeId": 2,
+            "capacity": 4,
+            "units": []
+        },
+        {
+            "tubeId": 3,
+            "capacity": 4,
+            "units": []
+        }
+    ],
+    "solution": [
+        {
+            "sourceIndex": 1,
+            "destinationIndex": 2,
+            "amount": 2,
+            "color": 3
+        },
+        {
+            "sourceIndex": 0,
+            "destinationIndex": 1,
+            "amount": 1,
+            "color": 2
+        },
+        {
+            "sourceIndex": 0,
+            "destinationIndex": 2,
+            "amount": 2,
+            "color": 3
+        },
+        {
+            "sourceIndex": 0,
+            "destinationIndex": 1,
+            "amount": 1,
+            "color": 2
+        }
+    ]
+}

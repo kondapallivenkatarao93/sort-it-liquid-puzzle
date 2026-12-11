@@ -1,0 +1,23 @@
+{
+    "name": "SortIt.UI",
+    "rootNamespace": "SortIt.UI",
+    "references": [
+        "SortIt.Data",
+        "SortIt.Puzzle",
+        "SortIt.Solver",
+        "SortIt.Save",
+        "SortIt.Core",
+        "DOTween.Modules",
+        "Unity.TextMeshPro",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

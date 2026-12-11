@@ -1,0 +1,117 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f573611a255aa2b42a48f207afdb09bf, type: 3}
+  m_Name: Level_045
+  m_EditorClassIdentifier: SortIt.Data::SortIt.Data.LevelData
+  levelNumber: 45
+  numberOfColors: 6
+  tubeCapacity: 4
+  numberOfEmptyTubes: 2
+  difficulty: 3
+  targetMoves: 19
+  optimalMoves: 17
+  generationSeed: 4793230
+  difficultyScore: 95.405266
+  startingTubes:
+  - tubeId: 0
+    capacity: 4
+    units: 05050107
+  - tubeId: 1
+    capacity: 4
+    units: 08020502
+  - tubeId: 2
+    capacity: 4
+    units: 02030801
+  - tubeId: 3
+    capacity: 4
+    units: 07020107
+  - tubeId: 4
+    capacity: 4
+    units: 01080708
+  - tubeId: 5
+    capacity: 4
+    units: 03030305
+  - tubeId: 6
+    capacity: 4
+    units: 
+  - tubeId: 7
+    capacity: 4
+    units: 
+  optionalSolution:
+  - sourceIndex: 0
+    destinationIndex: 6
+    amount: 1
+    color: 7
+  - sourceIndex: 2
+    destinationIndex: 0
+    amount: 1
+    color: 1
+  - sourceIndex: 3
+    destinationIndex: 6
+    amount: 1
+    color: 7
+  - sourceIndex: 4
+    destinationIndex: 2
+    amount: 1
+    color: 8
+  - sourceIndex: 4
+    destinationIndex: 6
+    amount: 1
+    color: 7
+  - sourceIndex: 2
+    destinationIndex: 4
+    amount: 2
+    color: 8
+  - sourceIndex: 0
+    destinationIndex: 7
+    amount: 2
+    color: 1
+  - sourceIndex: 3
+    destinationIndex: 7
+    amount: 1
+    color: 1
+  - sourceIndex: 1
+    destinationIndex: 3
+    amount: 1
+    color: 2
+  - sourceIndex: 1
+    destinationIndex: 0
+    amount: 1
+    color: 5
+  - sourceIndex: 1
+    destinationIndex: 3
+    amount: 1
+    color: 2
+  - sourceIndex: 4
+    destinationIndex: 1
+    amount: 3
+    color: 8
+  - sourceIndex: 4
+    destinationIndex: 7
+    amount: 1
+    color: 1
+  - sourceIndex: 5
+    destinationIndex: 0
+    amount: 1
+    color: 5
+  - sourceIndex: 2
+    destinationIndex: 5
+    amount: 1
+    color: 3
+  - sourceIndex: 3
+    destinationIndex: 2
+    amount: 3
+    color: 2
+  - sourceIndex: 3
+    destinationIndex: 6
+    amount: 1
+    color: 7

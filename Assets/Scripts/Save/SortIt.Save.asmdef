@@ -1,0 +1,16 @@
+{
+    "name": "SortIt.Save",
+    "rootNamespace": "SortIt.Save",
+    "references": [
+        "SortIt.Data"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
